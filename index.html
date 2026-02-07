@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration</title>
+
+    <!-- เชื่อมไฟล์ CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="register-box">
+        <h2>Registration</h2>
+        <form action="conect.php" method="post">
+            <label for="firstname">First Name</label>
+            <input type="text" id="firstname" name="FirstName" required>
+
+            <label for="lastname">Last Name</label>
+            <input type="text" id="lastname" name="LastName" required>
+
+            <label for="nickname">Nick Name</label>
+            <input type="text" id="nickname" name="NickName">
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="PhoneNumber"
+                   pattern="[0-9]{10}" placeholder="เช่น 0812345678" required>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+
+</body>
+</html>
